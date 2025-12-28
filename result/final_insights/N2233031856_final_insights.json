@@ -1,0 +1,87 @@
+{
+  "id": "+918319593720",
+  "timestamp": "2025-11-07T01:34:25.374022",
+  "Basic Information": {
+    "IVRS Number": "N2233031856",
+    "Owner Name": "Arjun Saini",
+    "Owner Contact": "+918319593720",
+    "Owner Address": "ROHIT NAGAR, PHASE -2 BAWADIA KALA",
+    "Climate Zone": null
+  },
+  "Energy Consumption": {
+    "Contract Demand (kWh)": "20.0",
+    "Meter Type": "Three-phase",
+    "Monthly Consumption & Bill": [
+      {
+        "month": "SEP-2025",
+        "kwh": 1747.0,
+        "bill": 13187.56
+      },
+      {
+        "month": "AUG-2025",
+        "kwh": 2027.0,
+        "bill": 15281.96
+      },
+      {
+        "month": "JUL-2025",
+        "kwh": 1868.0,
+        "bill": 14092.64
+      },
+      {
+        "month": "JUN-2025",
+        "kwh": 1928.0,
+        "bill": 14541.44
+      },
+      {
+        "month": "MAY-2025",
+        "kwh": 1510.0,
+        "bill": 11414.8
+      },
+      {
+        "month": "OCT-2024",
+        "kwh": 1519.0,
+        "bill": 11482.12
+      }
+    ]
+  },
+  "Solar Feasibility": {
+    "Existing Solar System": "No",
+    "Available Roof Area (m²)": "167.23",
+    "Shadowed Area (m²)": "0",
+    "No Shadow Area (m²)": "167.23",
+    "Calculated Installation Area (m²)": "167.23",
+    "Electric Panel Capacity (kW)": "20.0"
+  },
+  "Solar Insights": {
+    "13.7kW": {
+      "system_size_kw": 13.7,
+      "fits": true,
+      "area_needed_m2": 80.6,
+      "usable_area_m2": 167.2,
+      "annual_generation_kwh": 21193.9,
+      "annual_load_kwh": 21198.0,
+      "offset_kwh": 21193.9,
+      "offset_percent": 100.0,
+      "without_solar_cost_inr": 160045.0,
+      "with_solar_cost_inr": 31.0,
+      "annual_saving_inr": 160014.0,
+      "finance": {
+        "gross_capex_inr": 822000,
+        "subsidy_inr": 0,
+        "upfront_inr": 82200,
+        "net_capex_inr": 739800,
+        "interest_rate_percent": 8.15,
+        "approx_monthly_bill_inr": 13333.0,
+        "monthly_payment_inr": 13333.0,
+        "fixed_10yr_emi_inr": 9034.6,
+        "yearly_payment_inr": 159996.0,
+        "estimated_loan_duration_months": 240.0,
+        "estimated_loan_duration_years": 20.0,
+        "net_benefit_first_year_inr": 18.0,
+        "simple_payback_years": 4.6,
+        "explanation": "Interest rate = 8.15%. Loan duration auto-calculated so EMI ≈ user's average bill."
+      }
+    },
+    "summary": "13.7 kW system offsets 100.0% of your load, saving ~₹160014.0/yr. EMI ≈ ₹13333.0/month at 8.15% for about 20.0 years."
+  }
+}

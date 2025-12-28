@@ -1,0 +1,86 @@
+{
+  "id": "9755555629",
+  "timestamp": "2025-12-28T16:59:50.778248",
+  "Basic Information": {
+    "IVRS Number": "N2609019105",
+    "Owner Name": "SANDEEP SING",
+    "Owner Contact": "9755555629",
+    "Owner Address": "H.NO.286F/F KOTRA VILLAGE, OP, P.POLICE SCHOOL, BHOPAL",
+    "Climate Zone": null
+  },
+  "Energy Consumption": {
+    "Contract Demand (kWh)": "2.01",
+    "Meter Type": "Three-phase",
+    "Monthly Consumption & Bill": [
+      {
+        "month": "DEC-2025",
+        "kwh": 582,
+        "bill": 6402
+      },
+      {
+        "month": "NOV-2025",
+        "kwh": 196,
+        "bill": 2156
+      },
+      {
+        "month": "OCT-2025",
+        "kwh": 617,
+        "bill": 6787
+      },
+      {
+        "month": "SEP-2025",
+        "kwh": 439,
+        "bill": 4829
+      },
+      {
+        "month": "AUG-2025",
+        "kwh": 369,
+        "bill": 4059
+      },
+      {
+        "month": "JUL-2025",
+        "kwh": 407,
+        "bill": 4477
+      }
+    ]
+  },
+  "Solar Feasibility": {
+    "Existing Solar System": "No",
+    "Available Roof Area (m²)": "55.74",
+    "Shadowed Area (m²)": "0",
+    "No Shadow Area (m²)": "55.74",
+    "Calculated Installation Area (m²)": "55.74",
+    "Electric Panel Capacity (kW)": "2.01"
+  },
+  "Solar Insights": {
+    "3.3kW": {
+      "system_size_kw": 3.3,
+      "fits": true,
+      "area_needed_m2": 19.4,
+      "usable_area_m2": 55.7,
+      "annual_generation_kwh": 5105.1,
+      "annual_load_kwh": 5220.0,
+      "offset_kwh": 5105.1,
+      "offset_percent": 97.8,
+      "without_solar_cost_inr": 57420.0,
+      "with_solar_cost_inr": 1264.0,
+      "annual_saving_inr": 56156.0,
+      "finance": {
+        "gross_capex_inr": 198000,
+        "subsidy_inr": 78000,
+        "upfront_inr": 19800,
+        "net_capex_inr": 120000,
+        "interest_rate_percent": 7.0,
+        "approx_monthly_bill_inr": 4785.0,
+        "monthly_payment_inr": 4785.0,
+        "yearly_payment_inr": 57420.0,
+        "estimated_loan_duration_months": 27.2,
+        "estimated_loan_duration_years": 2.3,
+        "net_benefit_first_year_inr": -1264.0,
+        "ten_year_emi_inr": 1393,
+        "explanation": "Interest rate = 7.0%. Loan duration auto-calculated so EMI ≈ user's average bill."
+      }
+    },
+    "summary": "3.3 kW system offsets 97.8% of your load, saving ~₹56156.0/yr. EMI ≈ ₹4785.0/month at 7.0% for about 2.3 years."
+  }
+}
